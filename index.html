@@ -598,6 +598,7 @@
             }
         }
     </style>
+  <link rel="stylesheet" href="polish.css">
 </head>
 <body>
     <header>
@@ -737,10 +738,10 @@
                 <div class="contact-info">
                     <strong>Store Address:</strong><br>
                     #122 Malvar Street, Barangay San Isidro<br>
-                    City of Parañaque, NCR, Philippines<br><br>
+                    City of Parañaque 1700, NCR, Philippines<br><br>
                     <strong>Mobile:</strong> +63 908 734 6291<br>
-                    <strong>Email:</strong> <a href="mailto:contact@johnadoramarket.com">contact@johnadoramarket.com</a><br>
-                    <strong>Website:</strong> <a href="https://www.johnadoramarket.com">www.johnadoramarket.com</a><br>
+                    <strong>Email:</strong> <a href="mailto:support@johnadoraretail.site">support@johnadoraretail.site</a><br>
+                    <strong>Website:</strong> <a href="https://johnadoraretail.site">johnadoraretail.site</a><br>
                     <strong>Business Hours:</strong> Monday to Saturday, 8:00 AM – 6:00 PM<br>
                     <strong>VAT Registration No.:</strong> 714-063-825-000
                 </div>
@@ -828,7 +829,7 @@
             </div>
             <div class="footer-bottom">
                 &copy; 2025 Johnadora Retail Market. All rights reserved.<br>
-                #122 Malvar Street, Barangay San Isidro, Parañaque, NCR, Philippines | VAT Reg. No.: 714-063-825-000
+                #122 Malvar Street, Barangay San Isidro, Parañaque 1700, NCR, Philippines | VAT Reg. No.: 714-063-825-000
             </div>
         </div>
     </footer>
@@ -872,12 +873,12 @@
                     const itemDiv = document.createElement('div');
                     itemDiv.style.marginBottom = '0.6rem';
                     itemDiv.innerHTML = `
-                        <strong>₱{item.name}</strong> &times; ₱{item.qty} <span style="color:#666;">(₱₱{item.price.toFixed(2)} each)</span>
-                        <button style="margin-left:6px;background:none;color:var(--primary);border:none;cursor:pointer;font-size:1rem;" onclick="removeCartItem(₱{idx})" title="Remove">&#10005;</button>
+                        <strong>${item.name}</strong> &times; ${item.qty} <span style="color:#666;">(₱${item.price.toFixed(2)} each)</span>
+                        <button style="margin-left:6px;background:none;color:var(--primary);border:none;cursor:pointer;font-size:1rem;" onclick="removeCartItem(${idx})" title="Remove">&#10005;</button>
                     `;
                     cartItemsDiv.appendChild(itemDiv);
                 });
-                cartTotalDiv.textContent = `Total: ₱₱{total.toFixed(2)}`;
+                cartTotalDiv.textContent = `Total: ₱${total.toFixed(2)}`;
                 checkoutBtn.disabled = false;
             }
             // Update floating fab count
@@ -927,12 +928,12 @@
                     const itemDiv = document.createElement('div');
                     itemDiv.style.marginBottom = '0.6rem';
                     itemDiv.innerHTML = `
-                        <strong>₱{item.name}</strong> &times; ₱{item.qty} <span style="color:#666;">(₱₱{item.price.toFixed(2)} each)</span>
-                        <button class="cart-modal-remove" onclick="removeCartItem(₱{idx})" title="Remove">&#10005;</button>
+                        <strong>${item.name}</strong> &times; ${item.qty} <span style="color:#666;">(₱${item.price.toFixed(2)} each)</span>
+                        <button class="cart-modal-remove" onclick="removeCartItem(${idx})" title="Remove">&#10005;</button>
                     `;
                     itemsDiv.appendChild(itemDiv);
                 });
-                totalDiv.textContent = `Total: ₱₱{total.toFixed(2)}`;
+                totalDiv.textContent = `Total: ₱${total.toFixed(2)}`;
             }
         }
         function showCartModal() {
